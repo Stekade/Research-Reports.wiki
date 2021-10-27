@@ -1,0 +1,16 @@
+Industrial Control & Factory Automation Market by Solution (SCADA, PLC, DCS, MES, Industrial Safety, PAM), Component (Industrial Robots, Industrial 3D Printing, Process Analyzer, Machine Vision, HMI), Industry, Region - Global Forecast to 2026
+
+The [Industrial Control & Factory Automation Market](https://www.marketsandmarkets.com/Market-Reports/factory-industrial-automation-sme-smb-market-541.html?utm_source=Free&utm_medium=SE+2505&utm_campaign=Shekhar) size is projected to reach USD 197.8 billion by 2026 from an estimated USD 133.1 billion in 2021, at a CAGR of 8.2% from 2021 to 2026. Emergence of connected enterprises and requirement of mass manufacturing of products, government initiatives to promote industrial automation, adoption of emerging technologies such as IoT and AI in industrial environments, emphasis on industrial automation and optimum utilization of resources, and fiscal policies formulated by regional financial institutions to keep manufacturing facilities floating amidst COVID-19 crisis are among the factors driving the growth of the industrial control & factory automation market.
+
+Request for Free Sample Report – [Download](https://www.marketsandmarkets.com/requestsampleNew.asp?id=541&utm_source=Free&utm_medium=SE+2505&utm_campaign=Shekhar)
+COVID-19 Impact on the Global Industrial control & factory automation Market
+In 2020, COVID-19 had a negative effect on the industrial control & factory automation market, resulting in decreased shipments of component and solution of industrial control & factory automation and the revenues generated from them. As a result, a drop was witnessed in the growth trend of the market during the first half of 2020. This trend is expected to discontinue in the latter half of the year as the demand is expected to increase due to the growing concern for smart automation, energy and resource efficiency.
+
+Click Here To Buy Report [https://www.marketsandmarkets.com/Purchase/purchase_reportNew.asp?id=541&utm_source=Free&utm_medium=SE+2505&utm_campaign=Shekhar](https://www.marketsandmarkets.com/requestsampleNew.asp?id=541&utm_source=Free&utm_medium=SE+2505&utm_campaign=Shekhar)
+
+The COVID-19 pandemic has substantially impacted the value chain of the industrial control & factory automation market. The US, China, South Korea, and Japan, which have been adversely affected by the pandemic, account for a significant share of the global industrial control & factory automation manufacturing. The discrete industries and process industries are witnessing a low demand, which is expected to continue for the short term due to the global slowdown.
+
+[Don’t miss out on business opportunities in Industrial Control & Factory Automation Market. Speak to our analyst and gain crucial industry insights that will help your business grow.](https://www.marketsandmarkets.com/speaktoanalystNew.asp?id=541&utm_source=Free&utm_medium=SE+2505&utm_campaign=Shekhar)
+
+About MarketsandMarkets™
+MarketsandMarkets™ provides quantified B2B research on 30,000 high growth niche opportunities/threats which will impact 70% to 80% of worldwide companies’ revenues. Currently servicing 7500 customers worldwide including 80% of global Fortune 1000 companies as clients. Almost 75,000 top officers across eight industries worldwide approach MarketsandMarkets™ for their painpoints around revenues decisions
