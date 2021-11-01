@@ -1,0 +1,16 @@
+The report "[Intelligent Transportation System Market](https://www.marketsandmarkets.com/Market-Reports/intelligent-transport-systems-its-market-764.html?utm_source=Articles&utm_medium=SE+2415&utm_campaign=Shekhar) with COVID-19 Impact Analysis, by Offering, System (Advanced Traffic Management System, ITS-Enabled Transportation Pricing System, and Others), Application, and Geography - Global Forecast to 2025", is expected to grow from USD 17.9 billion in 2020 to USD 36.5 billion by 2025, at a CAGR of 15.3%. The growth is driven by factors such as increasing concerns toward public safety, growing traffic congestion problems, rising favorable government initiatives for effective traffic management, increasing adoption of eco-friendly automobile technologies, and development of smart cities across the world.
+Browse 103 market data Tables and 83 Figures spread through 217 Pages and in-depth TOC on "Intelligent Transportation System Market with COVID-19 Impact Analysis, by Offering, System (Advanced Traffic Management System, ITS-Enabled Transportation Pricing System, and Others), Application, and Geography - Global Forecast to 2025"
+View detailed Table of Content here - [https://www.marketsandmarkets.com/Market-Reports/intelligent-transport-systems-its-market-764.html](https://www.marketsandmarkets.com/Market-Reports/intelligent-transport-systems-its-market-764.html?utm_source=Articles&utm_medium=SE+2415&utm_campaign=Shekhar)
+
+[217 Pages Report] The global Intelligent Transportation System Market for roadways is expected to grow from USD 17.9 billion in 2020 to USD 36.5 billion by 2025, at a CAGR of 15.3%.
+The market growth can be attributed to several factors, such as increasing concerns toward public safety, growing traffic congestion problems, rising favorable government initiatives for effective traffic management, increasing adoption of eco-friendly automobile technologies, and development of smart cities across the world.
+
+[Download Report PDF](https://www.marketsandmarkets.com/pdfdownloadNew.asp?id=764&utm_source=Articles&utm_medium=SE+2415&utm_campaign=Shekhar)
+
+ITS Market Size, Forecast to 2025 With COVID-19 Impact Analysis
+The Intelligent Transportation System Market includes major Tier I and II suppliers such as Thales Group (France), Siemens (Germany), Kapsch TrafficCom (Austria), Garmin (US), TomTom International BV (Netherlands), Cubic Corporation (US), Q-Free ASA (Norway), EFKON GmbH (Austria), FLIR Systems, Inc. (US), Indra Sistemas (Spain), and Denso Corporation (Japan). These suppliers have their manufacturing facilities spread across various countries across North America, Europe, APAC, and RoW. COVID-19 has impacted their businesses as well.
+
+[Request for Sample Report](https://www.marketsandmarkets.com/pdfdownloadNew.asp?id=764&utm_source=Articles&utm_medium=SE+2415&utm_campaign=Shekhar)
+
+About MarketsandMarkets™
+MarketsandMarkets™ provides quantified B2B research on 30,000 high growth niche opportunities/threats which will impact 70% to 80% of worldwide companies’ revenues. Currently servicing 7500 customers worldwide including 80% of global Fortune 1000 companies as clients. Almost 75,000 top officers across eight industries worldwide approach MarketsandMarkets™ for their painpoints around revenues decisions.
