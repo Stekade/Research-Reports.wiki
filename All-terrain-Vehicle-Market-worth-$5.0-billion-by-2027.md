@@ -1,8 +1,6 @@
 “Increase in demand for all-terrain vehicles will be majorly driven by rise in inclination towards adventurous sports/championships and recreational events accompanied with rising applications in agriculture and military operations”
 
-The [All-terrain vehicle market](https://www.marketsandmarkets.com/Market-Reports/all-terrain-vehicle-market-255821381.html), by value, is projected to reach USD 5.0 billion by 2027 from an estimated USD 4.3 billion in 2022, at a CAGR of 2.7% from 2022 to 2027. The market has a promising growth potential due to factors like rising applications from farm management to enhancing military mobility operations, including ease in regulatory norms for registration across different regions of world. The growth opportunity is al
-
-so driven by factors such as rising popularity of ATVs in recreational activities, mainly worldwide championships, sports and entertainment purpose.
+The [All-terrain vehicle market](https://www.marketsandmarkets.com/Market-Reports/all-terrain-vehicle-market-255821381.html), by value, is projected to reach USD 5.0 billion by 2027 from an estimated USD 4.3 billion in 2022, at a CAGR of 2.7% from 2022 to 2027. The market has a promising growth potential due to factors like rising applications from farm management to enhancing military mobility operations, including ease in regulatory norms for registration across different regions of world. The growth opportunity is also driven by factors such as rising popularity of ATVs in recreational activities, mainly worldwide championships, sports and entertainment purpose.
 
 “Military & Defence: The fastest growing segment in terms of applications for all-terrain vehicles”
 
